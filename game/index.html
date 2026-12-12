@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERNFALL — twelve depths, one lantern, a map that fills as you go</title>
+<meta name="description" content="An original maze game: twelve procedurally carved depths under fog-of-war, brass keys and locked gates, embers, gloom wisps, and every run timed and counted against par. Keyboard and mouse, offline, no network.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='7' width='14' height='19' rx='3' fill='%23ffca6a' stroke='%236b4a1e' stroke-width='2'/%3E%3Cellipse cx='16' cy='17' rx='3.4' ry='5.6' fill='%23fff3cf'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0c0906;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  #game {
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 18px 70px rgba(0, 0, 0, 0.75), 0 0 0 1px #3a2f22;
+    cursor: pointer;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"
+  aria-label="LANTERNFALL maze game. Walk with WASD or arrow keys, click a corridor to pathfind, press E to open a locked gate with a brass key, reach the gold dawn gate."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
